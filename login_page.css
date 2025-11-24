@@ -1,0 +1,119 @@
+*{
+    margin: 0;
+    padding: 0;
+    font-family: 'Poppins', sans-serif;
+    box-sizing: border-box;
+}
+
+body{
+    background-image: linear-gradient(rgba(0,0,50,0.8),rgba(0,0,50,0.8)),url(459-background.jpg);
+    display: flex;
+    flex-direction: column;
+    background-position: center;
+    align-items: center;
+    justify-content: center;
+    min-height: 100vh;
+    width: 100%;
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+    font-size: 1rem; 
+}
+
+.icon{
+    height: 10vh;
+    justify-content: center;
+    align-items: center;
+}
+
+.icon img{
+    max-height: 100%;
+}
+
+.container{
+    position: relative;
+    max-width: 90%;
+    height: auto;
+    max-width: 450px;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    background-color: rgba(255,255,255,0.1);
+    padding: 2rem; 
+    border-radius: 1rem;
+}
+
+.log{
+    font-size: 2rem; 
+    margin-bottom: 2rem;
+    color: #ffffff;
+    position: relative;
+    font-family: "Kalnia Glaze", serif;
+}
+
+.input-field{
+    border-radius: 1.5rem;
+    margin: 1.5rem 0;
+    display: flex;
+    align-items: center;
+    background-color: rgba(255,255,255,0.1);
+    padding: 1rem;
+}
+
+#username, #password{
+    color: #ffffff;
+    width: 100%; 
+}
+
+form label{
+    color: gray;
+    font-size: 1rem; 
+}
+
+input{
+    width: 100%;
+    border: none;
+    outline: none;
+    padding: 1rem;
+    border-radius: 1rem;
+    background: transparent;
+    font-size: 1rem; 
+}
+
+.input-field i{
+    margin-left: 1.5rem;
+    color: #ffffff;
+    background-color: rgba(255,255,255,0.1);
+}
+
+.input-group p a{
+    text-decoration: none;
+    color: rgb(209, 112, 20);
+    font-size: 1rem;
+}
+
+.input-group p a:hover, a:hover{
+    color: rgb(209, 112, 20);
+    text-decoration: none;
+}
+
+button{
+    background: linear-gradient(90deg, rgba(2,0,36,1) 0%, rgba(9,9,121,1) 35%, rgba(0,212,255,1) 100%);
+    border-radius: 1.5rem;
+    padding: 1rem 2rem;
+    cursor: pointer;
+    border: none;
+    color: gray;
+    font-size: 1rem;
+    transition: background-color 0.3s ease;
+}
+
+button:hover{
+    background-color: #1a5eb8;
+}
+
+
+body, .container {
+    max-width: 100%;
+    overflow-x: hidden;
+}

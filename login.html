@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Login</title>
+    <link rel="icon" href="logo-no-background.png" type="image">
+    <link rel="stylesheet" href="login_page.css">
+</head>
+<body>
+    <div class="container">
+        <div class="icon">
+            <img src="logo-no-background.png">
+        </div><br>
+        <div class="log">LOGIN</div>
+            <form action="login.php" method="post">
+                    <div class="input-field">
+                    <label for="username">Username:</label>
+                    <input type="text" id="username" name="username" required>
+                    </div>
+                    <div class="input-field">
+                    <label for="password">Password:</label>
+                    <input type="password" id="password" name="password" required>
+                    </div>
+                    <p > <a href="register.php">Don't have an account? Register</a></p>
+                    <br>
+                    <button type="submit">Login</button>
+            </form>
+        </div>
+    </div>
+</body>
+</html>
